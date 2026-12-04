@@ -18,6 +18,10 @@ Open the repo in GitHub Codespaces. On first open, the dev container:
 3. Points the Python interpreter at `.venv/bin/python`
 4. Pre-forwards port 5000
 
+Wait for the setup to finish before running the app. If you already have a
+codespace from before this configuration was added, run **Codespaces: Rebuild
+Container** from the Command Palette.
+
 ## Run the app
 
 Open a terminal in the codespace (it activates `.venv` automatically):
