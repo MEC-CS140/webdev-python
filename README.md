@@ -15,16 +15,12 @@ Open the repo in GitHub Codespaces. On first open, the dev container:
 1. Installs the Python + Jupyter VS Code extensions
 2. Runs `postCreateCommand`: creates `.venv` and installs `requirements.txt`
    (flask, ipykernel) into it
-3. Lets the Python extension discover the workspace's `.venv`
+3. Makes `.venv` available to the Python and Jupyter extensions and terminals
 4. Pre-forwards port 5000
 
 Wait for the setup to finish before running the app. If you already have a
 codespace from before this configuration was added, run **Codespaces: Rebuild
 Container** from the Command Palette.
-
-If Python does not select `.venv` automatically, use **Python: Select
-Interpreter** in the Command Palette and choose `.venv`. Select the same
-environment as the kernel when opening the notebook.
 
 ## Run the app
 
