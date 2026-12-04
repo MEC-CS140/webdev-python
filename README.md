@@ -1,12 +1,9 @@
 # CS 140 — Study Session Planner (Flask in Codespaces)
 
-Starter repo for the CS140 lecture *"Putting Python on the Web: Flask in a Codespace."*
 
 ## What this is
 
-A premade Flask app students experiment with. They warm up with the
-`recommend()` function in `warmup.ipynb`, then connect the same function to
-an HTML form served by Flask — form → request → server → response.
+A premade Flask app to experiment with. 
 
 ## Setup (automatic)
 
