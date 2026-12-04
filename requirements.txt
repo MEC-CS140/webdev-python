@@ -1,0 +1,5 @@
+flask
+ipykernel
+# gradio  # uncomment if students run the Gradio demo themselves —
+#          it is a heavy install (~100+ MB of deps); the instructor demo
+#          keeps student setup fast

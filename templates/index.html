@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Session Planner</title>
+    <!-- This is the CSS file connection: head links the stylesheet -->
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <main class="card">
+        <h1>Study Session Planner</h1>
+        <p>Enter how many minutes you have, and we'll recommend a plan.</p>
+
+        <!-- method="get" puts the value in the address bar: /?minutes=25.
+             The server reads the input's NAME attribute, not its id. -->
+        <form method="get" action="/">
+            <label for="minutes">Minutes available:</label>
+            <input type="number" id="minutes" name="minutes" min="1" max="180" required>
+            <button type="submit">Get my plan</button>
+        </form>
+
+        {% if recommendation %}
+        <!-- The class attribute is what CSS selects with .result -->
+        <p class="result">{{ recommendation }}</p>
+        {% else %}
+        <p class="hint">Your recommendation will appear here.</p>
+        {% endif %}
+    </main>
+</body>
+</html>
