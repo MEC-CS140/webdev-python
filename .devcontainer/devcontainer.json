@@ -1,7 +1,7 @@
 {
   "name": "CS 140 Python",
   "image": "mcr.microsoft.com/devcontainers/python:3.12-bookworm",
-  "postCreateCommand": "python -m venv .venv && .venv/bin/python -m pip install -r requirements.txt",
+  "postCreateCommand": "sh .devcontainer/setup.sh",
   "waitFor": "postCreateCommand",
   "remoteEnv": {
     "PATH": "${containerWorkspaceFolder}/.venv/bin:${containerEnv:PATH}"

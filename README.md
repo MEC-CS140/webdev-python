@@ -35,7 +35,7 @@ Try `/?minutes=25` and `/?minutes=10`.
 
 | Path | Purpose |
 |---|---|
-| `.devcontainer/devcontainer.json` | Container config: venv setup, extensions, port 5000 |
+| `.devcontainer/` | Container config and environment setup |
 | `app.py` | Flask app with `recommend()` + routes |
 | `templates/index.html` | The form (Jinja template) |
 | `static/style.css` | Styling with element + class selectors |
